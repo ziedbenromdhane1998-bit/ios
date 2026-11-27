@@ -1,0 +1,281 @@
+/* TripMate — Traduction française.
+   Les clés sont identiques dans les trois fichiers en/fr/ar. */
+
+/* Application / configuration */
+"app.tagline" = "Mieux planifier. Mieux voyager.";
+"setup.title" = "Configuration requise";
+"setup.body" = "TripMate a besoin de quelques étapes de configuration avant de pouvoir démarrer.";
+"setup.step1" = "Créez un projet Firebase et téléchargez GoogleService-Info.plist.";
+"setup.step2" = "Ajoutez le fichier plist à la cible de l'application et activez la connexion par e-mail/mot de passe et avec Google.";
+"setup.step3" = "Publiez les règles et les index Firestore depuis le dossier firebase.";
+"setup.step4" = "Ajoutez le schéma d'URL inversé de Google Connexion dans Info.plist.";
+"setup.note" = "Une fois ces étapes terminées, reconstruisez et lancez l'application.";
+
+/* Onglets */
+"tab.home" = "Accueil";
+"tab.explore" = "Découvrir";
+"tab.trips" = "Voyages";
+"tab.favorites" = "Favoris";
+"tab.profile" = "Profil";
+
+/* Authentification */
+"auth.forgotPassword" = "Mot de passe oublié ?";
+"auth.google" = "Continuer avec Google";
+"auth.hasAccount" = "Vous avez déjà un compte ? Connectez-vous";
+"auth.noAccount" = "Pas encore de compte ? Inscrivez-vous";
+"auth.or" = "ou";
+"register.title" = "Créer un compte";
+"register.subtitle" = "Créez votre compte pour commencer à planifier.";
+"register.passwordHint" = "Utilisez au moins 6 caractères.";
+"field.email" = "E-mail";
+"field.password" = "Mot de passe";
+"field.confirmPassword" = "Confirmer le mot de passe";
+"field.fullName" = "Nom complet";
+"action.login" = "Se connecter";
+"action.createAccount" = "Créer un compte";
+
+/* Première utilisation */
+"onboarding.1.title" = "Découvrez le monde";
+"onboarding.1.body" = "Explorez de véritables destinations aux quatre coins du monde.";
+"onboarding.2.title" = "Planifiez facilement";
+"onboarding.2.body" = "Créez des voyages et des itinéraires quotidiens en quelques minutes.";
+"onboarding.3.title" = "Explorez sur la carte";
+"onboarding.3.body" = "Trouvez des lieux, consultez la météo et voyagez en toute confiance.";
+"onboarding.getStarted" = "Commencer";
+"action.skip" = "Passer";
+"action.next" = "Suivant";
+
+/* Accueil */
+"home.title" = "Accueil";
+"home.greeting" = "Bonjour, %@";
+"home.subtitle" = "Où vous mènera votre prochaine aventure ?";
+"home.popular" = "Destinations populaires";
+"home.weather" = "Météo";
+"home.weather.location" = "Météo à %@";
+"home.upcomingTrips" = "Voyages à venir";
+"home.favorites" = "Favoris enregistrés";
+"home.quickActions" = "Actions rapides";
+
+/* Découvrir */
+"explore.title" = "Découvrir";
+"explore.searchPrompt" = "Rechercher un pays ou une capitale";
+"explore.noResults" = "Aucune destination trouvée";
+"explore.noResults.body" = "Essayez une autre recherche ou effacez vos filtres.";
+"filter.allRegions" = "Toutes les régions";
+
+/* Détail d'une destination */
+"destination.title" = "Destination";
+"destination.about" = "À propos de cette destination";
+"destination.capital" = "Capitale";
+"destination.region" = "Région";
+"destination.population" = "Population";
+"destination.currency" = "Devise";
+"destination.languages" = "Langues";
+"destination.description.unavailable" = "Description indisponible";
+"destination.coordinates.unavailable" = "Coordonnées indisponibles";
+
+/* Carte */
+"map.title" = "Carte";
+"map.searchPrompt" = "Rechercher un lieu";
+"map.noResults" = "Aucun lieu trouvé";
+"map.noResults.body" = "Essayez un autre terme de recherche.";
+"map.selectedTitle" = "Lieu sélectionné";
+"map.coordinates" = "Coordonnées";
+"map.openDirections" = "Ouvrir l'itinéraire";
+
+/* Voyages */
+"trips.title" = "Mes voyages";
+"trip.create" = "Créer un voyage";
+"trip.edit" = "Modifier le voyage";
+"trip.delete" = "Supprimer le voyage";
+"trip.delete.confirm" = "Supprimer ce voyage ? Toutes ses activités seront également supprimées.";
+"trip.status.title" = "Statut du voyage";
+"trip.status.planned" = "Prévu";
+"trip.status.active" = "En cours";
+"trip.status.completed" = "Terminé";
+"trip.duration" = "Durée";
+"trip.budget" = "Budget";
+"trip.notes" = "Notes";
+"trip.activities" = "Activités";
+"trip.map" = "Voir sur la carte";
+
+/* Itinéraire */
+"itinerary.title" = "Itinéraire";
+"itinerary.add" = "Ajouter une activité";
+"itinerary.edit" = "Modifier l'activité";
+"itinerary.empty" = "Aucune activité prévue";
+"itinerary.time" = "Heure";
+"itinerary.category" = "Catégorie";
+"itinerary.location" = "Lieu";
+"itinerary.description" = "Description";
+"itinerary.date" = "Date";
+"itinerary.dateRange" = "Dates";
+"itinerary.delete.confirm" = "Supprimer cette activité ?";
+
+/* Favoris */
+"favorites.title" = "Mes favoris";
+
+/* Profil */
+"profile.title" = "Profil";
+"profile.traveler" = "Voyageur";
+"profile.edit" = "Modifier le profil";
+"profile.save" = "Enregistrer les modifications";
+"profile.logout" = "Se déconnecter";
+"profile.logout.confirm" = "Voulez-vous vraiment vous déconnecter ?";
+"profile.trips" = "Mes voyages";
+"profile.favorites" = "Mes favoris";
+"profile.settings" = "Paramètres";
+
+/* Paramètres */
+"settings.title" = "Paramètres";
+"settings.appearance" = "Apparence";
+"settings.theme" = "Thème";
+"settings.language" = "Langue";
+"settings.notifications" = "Notifications";
+"settings.tripReminders" = "Rappels de voyage";
+"settings.weatherAlerts" = "Alertes météo";
+"settings.passwordReset" = "Réinitialiser le mot de passe";
+"settings.reset" = "Envoyer le lien";
+"settings.reset.sent" = "E-mail de réinitialisation envoyé.";
+"settings.logout" = "Se déconnecter";
+"settings.logout.confirm" = "Voulez-vous vraiment vous déconnecter ?";
+"settings.about" = "À propos de TripMate";
+"settings.version" = "Version";
+
+/* Actions courantes */
+"action.save" = "Enregistrer";
+"action.cancel" = "Annuler";
+"action.delete" = "Supprimer";
+"action.edit" = "Modifier";
+"action.close" = "Fermer";
+"action.create" = "Créer";
+"action.done" = "Terminé";
+"action.back" = "Retour";
+"action.share" = "Partager";
+"action.retry" = "Réessayer";
+"action.clear" = "Effacer";
+"action.seeAll" = "Tout voir";
+"action.explore" = "Découvrir";
+"action.seeOnMap" = "Voir sur la carte";
+"action.createTrip" = "Créer un voyage";
+"action.addFavorite" = "Ajouter aux favoris";
+"action.removeFavorite" = "Retirer des favoris";
+
+/* Chargement, états vides et erreurs */
+"state.loading" = "Chargement...";
+"state.loading.explore" = "Recherche de destinations...";
+"state.empty.explore" = "Aucune destination à afficher";
+"state.empty.home.title" = "Rien ici pour l'instant";
+"state.empty.home.body" = "Vérifiez votre connexion et réessayez.";
+"state.empty.trips" = "Aucun voyage pour le moment";
+"state.empty.trips.body" = "Planifiez votre premier voyage.";
+"state.empty.favorites" = "Aucun favori pour le moment";
+"state.empty.activities" = "Aucune activité pour le moment";
+"state.error.title" = "Une erreur est survenue";
+
+/* Validation */
+"validation.name" = "Saisissez au moins 2 caractères.";
+"validation.email" = "Saisissez une adresse e-mail valide.";
+"validation.password" = "Le mot de passe doit contenir au moins 6 caractères.";
+"validation.password.match" = "Les mots de passe ne correspondent pas.";
+"validation.password.required" = "Saisissez votre mot de passe pour continuer.";
+"validation.trip.title" = "Saisissez un titre pour le voyage.";
+"validation.trip.destination" = "Saisissez une destination.";
+"validation.trip.dates" = "La date de fin doit être postérieure à la date de début.";
+"validation.trip.budget" = "Le budget doit être un nombre positif.";
+"validation.activity.title" = "Saisissez un titre pour l'activité.";
+"validation.activity.time" = "Saisissez une heure pour cette activité.";
+"validation.activity.date" = "Choisissez aujourd'hui ou une date ultérieure.";
+"validation.activity.range" = "La date de l'activité doit être comprise dans les dates du voyage.";
+
+/* Erreurs */
+"error.firebase.notConfigured" = "Firebase n'est pas encore configuré. Ajoutez GoogleService-Info.plist pour terminer la configuration.";
+"error.google.unavailable" = "La connexion Google n'est pas disponible sur cet appareil.";
+"error.url" = "L'URL de la requête n'est pas valide.";
+"error.response" = "Le serveur a renvoyé une réponse invalide.";
+"error.http" = "La requête a échoué avec le code %d.";
+"error.decoding" = "Impossible de lire les données renvoyées par le serveur.";
+"error.noData" = "Le serveur n'a renvoyé aucune donnée.";
+"error.network" = "Erreur réseau : %@";
+"error.unauthorized" = "Connectez-vous pour continuer.";
+"error.notFound" = "Nous n'avons pas trouvé ce que vous cherchiez.";
+
+/* Météo (codes WMO) */
+"weather.current" = "Météo actuelle";
+"weather.feelsLike" = "Ressenti";
+"weather.humidity" = "Humidité";
+"weather.wind" = "Vent";
+"weather.unavailable" = "Météo indisponible";
+"weather.clear" = "Ciel dégagé";
+"weather.partlyCloudy" = "Partiellement nuageux";
+"weather.overcast" = "Couvert";
+"weather.fog" = "Brouillard";
+"weather.drizzle" = "Bruine";
+"weather.rain" = "Pluie";
+"weather.snow" = "Neige";
+"weather.showers" = "Averses";
+"weather.thunderstorm" = "Orage";
+"weather.thunderstormHail" = "Orage avec grêle";
+"weather.unknown" = "Conditions inconnues";
+
+/* Notifications */
+"notification.trip.title" = "Voyage à venir";
+"notification.trip.body" = "Votre voyage « %@ » approche bientôt.";
+
+/* Détail de destination et champs du formulaire de voyage */
+"action.ok" = "OK";
+"destination.summary" = "Aperçu";
+"destination.createTrip" = "Planifier un voyage ici";
+"destination.notAvailable" = "Non disponible";
+"destination.facts" = "Informations clés";
+"destination.coordinates" = "Coordonnées";
+"destination.currencies" = "Devises";
+"field.tripTitle" = "Titre du voyage";
+"field.destination" = "Destination";
+"field.currency" = "Devise";
+"field.budget" = "Budget";
+"field.startDate" = "Date de début";
+"field.endDate" = "Date de fin";
+"field.notes" = "Notes";
+"map.viewOnMap" = "Voir sur la carte";
+"trip.destination" = "Destination";
+"trip.dates" = "Dates";
+"trip.itinerary" = "Itinéraire";
+"trip.delete.confirmTitle" = "Supprimer le voyage ?";
+"trip.delete.confirmMessage" = "« %@ » sera supprimé avec toutes ses activités.";
+
+/* Catégories d'activités (clé dynamique ActivityCategory.localizationKey) */
+"activity.category.sightseeing" = "Visites";
+"activity.category.food" = "Repas";
+"activity.category.transport" = "Transport";
+"activity.category.lodging" = "Hébergement";
+"activity.category.adventure" = "Aventure";
+"activity.category.shopping" = "Shopping";
+"activity.category.other" = "Autre";
+
+/* Champs du formulaire d'activité */
+"activity.add" = "Ajouter une activité";
+"activity.category" = "Catégorie";
+"field.activityTitle" = "Titre de l'activité";
+"field.date" = "Date";
+"field.description" = "Description";
+"field.location" = "Lieu";
+"field.time" = "Heure";
+
+/* Libellés supplémentaires : profil, réglages et thème */
+"action.logout" = "Se déconnecter";
+"app.name" = "TripMate";
+"profile.editName" = "Modifier le nom";
+"profile.logout.confirmMessage" = "Vous devrez vous reconnecter pour synchroniser vos voyages.";
+"profile.logout.confirmTitle" = "Se déconnecter de TripMate ?";
+"settings.about.body" = "TripMate 1.0 — un planificateur de voyages étudiant conçu avec SwiftUI, Firebase et des API ouvertes réelles.";
+"settings.language.ar" = "Arabe";
+"settings.language.en" = "Anglais";
+"settings.language.fr" = "Français";
+"settings.notifications.enabled" = "Activer les notifications";
+"settings.notifications.tripReminders" = "Rappels de voyage";
+"settings.notifications.weatherAlerts" = "Alertes météo";
+"settings.reset.send" = "Envoyer le lien";
+"settings.theme.dark" = "Sombre";
+"settings.theme.light" = "Clair";
+"settings.theme.system" = "Système";

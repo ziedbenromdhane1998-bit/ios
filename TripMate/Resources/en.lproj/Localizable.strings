@@ -1,0 +1,281 @@
+/* TripMate — English (Base) localization.
+   Keys are shared by all three languages; keep en/fr/ar in sync. */
+
+/* App / setup */
+"app.tagline" = "Plan smarter. Travel better.";
+"setup.title" = "Setup required";
+"setup.body" = "TripMate needs a few configuration steps before it can run.";
+"setup.step1" = "Create a Firebase project and download GoogleService-Info.plist.";
+"setup.step2" = "Add the plist to the app target and enable Email/Password and Google sign-in.";
+"setup.step3" = "Publish the Firestore rules and indexes from the firebase folder.";
+"setup.step4" = "Add the Google Sign-In reversed URL scheme to Info.plist.";
+"setup.note" = "After completing these steps, rebuild and run the app.";
+
+/* Tabs */
+"tab.home" = "Home";
+"tab.explore" = "Explore";
+"tab.trips" = "Trips";
+"tab.favorites" = "Favorites";
+"tab.profile" = "Profile";
+
+/* Authentication */
+"auth.forgotPassword" = "Forgot password?";
+"auth.google" = "Continue with Google";
+"auth.hasAccount" = "Already have an account? Log in";
+"auth.noAccount" = "Don't have an account? Sign up";
+"auth.or" = "or";
+"register.title" = "Create account";
+"register.subtitle" = "Create your account to start planning.";
+"register.passwordHint" = "Use at least 6 characters.";
+"field.email" = "Email";
+"field.password" = "Password";
+"field.confirmPassword" = "Confirm password";
+"field.fullName" = "Full name";
+"action.login" = "Log in";
+"action.createAccount" = "Create account";
+
+/* Onboarding */
+"onboarding.1.title" = "Discover the world";
+"onboarding.1.body" = "Browse real destinations from around the globe.";
+"onboarding.2.title" = "Plan with ease";
+"onboarding.2.body" = "Build trips and daily itineraries in minutes.";
+"onboarding.3.title" = "Explore on the map";
+"onboarding.3.body" = "Find places, check the weather, and travel with confidence.";
+"onboarding.getStarted" = "Get started";
+"action.skip" = "Skip";
+"action.next" = "Next";
+
+/* Home */
+"home.title" = "Home";
+"home.greeting" = "Hello, %@";
+"home.subtitle" = "Where will your next adventure take you?";
+"home.popular" = "Popular destinations";
+"home.weather" = "Weather";
+"home.weather.location" = "Weather in %@";
+"home.upcomingTrips" = "Upcoming trips";
+"home.favorites" = "Saved favorites";
+"home.quickActions" = "Quick actions";
+
+/* Explore */
+"explore.title" = "Explore";
+"explore.searchPrompt" = "Search countries or capitals";
+"explore.noResults" = "No destinations found";
+"explore.noResults.body" = "Try a different search or clear your filters.";
+"filter.allRegions" = "All regions";
+
+/* Destination detail */
+"destination.title" = "Destination";
+"destination.about" = "About this destination";
+"destination.capital" = "Capital";
+"destination.region" = "Region";
+"destination.population" = "Population";
+"destination.currency" = "Currency";
+"destination.languages" = "Languages";
+"destination.description.unavailable" = "Description unavailable";
+"destination.coordinates.unavailable" = "Coordinates unavailable";
+
+/* Map */
+"map.title" = "Map";
+"map.searchPrompt" = "Search for a place";
+"map.noResults" = "No places found";
+"map.noResults.body" = "Try another search term.";
+"map.selectedTitle" = "Selected place";
+"map.coordinates" = "Coordinates";
+"map.openDirections" = "Open directions";
+
+/* Trips */
+"trips.title" = "My trips";
+"trip.create" = "Create trip";
+"trip.edit" = "Edit trip";
+"trip.delete" = "Delete trip";
+"trip.delete.confirm" = "Delete this trip? All of its activities will be removed.";
+"trip.status.title" = "Trip status";
+"trip.status.planned" = "Planned";
+"trip.status.active" = "In progress";
+"trip.status.completed" = "Completed";
+"trip.duration" = "Duration";
+"trip.budget" = "Budget";
+"trip.notes" = "Notes";
+"trip.activities" = "Activities";
+"trip.map" = "View on map";
+
+/* Itinerary */
+"itinerary.title" = "Itinerary";
+"itinerary.add" = "Add activity";
+"itinerary.edit" = "Edit activity";
+"itinerary.empty" = "No activities planned yet";
+"itinerary.time" = "Time";
+"itinerary.category" = "Category";
+"itinerary.location" = "Location";
+"itinerary.description" = "Description";
+"itinerary.date" = "Date";
+"itinerary.dateRange" = "Dates";
+"itinerary.delete.confirm" = "Delete this activity?";
+
+/* Favorites */
+"favorites.title" = "My favorites";
+
+/* Profile */
+"profile.title" = "Profile";
+"profile.traveler" = "Traveler";
+"profile.edit" = "Edit profile";
+"profile.save" = "Save changes";
+"profile.logout" = "Log out";
+"profile.logout.confirm" = "Are you sure you want to log out?";
+"profile.trips" = "My trips";
+"profile.favorites" = "My favorites";
+"profile.settings" = "Settings";
+
+/* Settings */
+"settings.title" = "Settings";
+"settings.appearance" = "Appearance";
+"settings.theme" = "Theme";
+"settings.language" = "Language";
+"settings.notifications" = "Notifications";
+"settings.tripReminders" = "Trip reminders";
+"settings.weatherAlerts" = "Weather alerts";
+"settings.passwordReset" = "Reset password";
+"settings.reset" = "Send reset link";
+"settings.reset.sent" = "Password reset email sent.";
+"settings.logout" = "Log out";
+"settings.logout.confirm" = "Are you sure you want to log out?";
+"settings.about" = "About TripMate";
+"settings.version" = "Version";
+
+/* Common actions */
+"action.save" = "Save";
+"action.cancel" = "Cancel";
+"action.delete" = "Delete";
+"action.edit" = "Edit";
+"action.close" = "Close";
+"action.create" = "Create";
+"action.done" = "Done";
+"action.back" = "Back";
+"action.share" = "Share";
+"action.retry" = "Try again";
+"action.clear" = "Clear";
+"action.seeAll" = "See all";
+"action.explore" = "Explore";
+"action.seeOnMap" = "See on map";
+"action.createTrip" = "Create trip";
+"action.addFavorite" = "Add to favorites";
+"action.removeFavorite" = "Remove from favorites";
+
+/* Loading / empty / error states */
+"state.loading" = "Loading...";
+"state.loading.explore" = "Finding destinations...";
+"state.empty.explore" = "No destinations to show";
+"state.empty.home.title" = "Nothing here yet";
+"state.empty.home.body" = "Check your connection and try again.";
+"state.empty.trips" = "No trips yet";
+"state.empty.trips.body" = "Start planning your first trip.";
+"state.empty.favorites" = "No favorites yet";
+"state.empty.activities" = "No activities yet";
+"state.error.title" = "Something went wrong";
+
+/* Validation */
+"validation.name" = "Enter at least 2 characters.";
+"validation.email" = "Enter a valid email address.";
+"validation.password" = "Password must be at least 6 characters.";
+"validation.password.match" = "Passwords don't match.";
+"validation.password.required" = "Enter your password to continue.";
+"validation.trip.title" = "Enter a trip title.";
+"validation.trip.destination" = "Enter a destination.";
+"validation.trip.dates" = "The end date must be after the start date.";
+"validation.trip.budget" = "Budget must be a positive number.";
+"validation.activity.title" = "Enter an activity title.";
+"validation.activity.time" = "Enter a time for this activity.";
+"validation.activity.date" = "Choose today or a later date.";
+"validation.activity.range" = "The activity date must be within the trip dates.";
+
+/* Errors */
+"error.firebase.notConfigured" = "Firebase isn't configured yet. Add GoogleService-Info.plist to finish setup.";
+"error.google.unavailable" = "Google Sign-In is unavailable on this device.";
+"error.url" = "The request URL is invalid.";
+"error.response" = "The server returned an invalid response.";
+"error.http" = "Request failed with status code %d.";
+"error.decoding" = "We couldn't read the data from the server.";
+"error.noData" = "No data was returned by the server.";
+"error.network" = "Network error: %@";
+"error.unauthorized" = "Please sign in to continue.";
+"error.notFound" = "We couldn't find what you were looking for.";
+
+/* Weather (WMO codes) */
+"weather.current" = "Current weather";
+"weather.feelsLike" = "Feels like";
+"weather.humidity" = "Humidity";
+"weather.wind" = "Wind";
+"weather.unavailable" = "Weather unavailable";
+"weather.clear" = "Clear sky";
+"weather.partlyCloudy" = "Partly cloudy";
+"weather.overcast" = "Overcast";
+"weather.fog" = "Fog";
+"weather.drizzle" = "Drizzle";
+"weather.rain" = "Rain";
+"weather.snow" = "Snow";
+"weather.showers" = "Showers";
+"weather.thunderstorm" = "Thunderstorm";
+"weather.thunderstormHail" = "Thunderstorm with hail";
+"weather.unknown" = "Unknown conditions";
+
+/* Notifications */
+"notification.trip.title" = "Upcoming trip";
+"notification.trip.body" = "Your trip \"%@\" is coming up soon.";
+
+/* Destination detail and trip form fields (additional screens) */
+"action.ok" = "OK";
+"destination.summary" = "Overview";
+"destination.createTrip" = "Plan a trip here";
+"destination.notAvailable" = "Not available";
+"destination.facts" = "Quick facts";
+"destination.coordinates" = "Coordinates";
+"destination.currencies" = "Currencies";
+"field.tripTitle" = "Trip title";
+"field.destination" = "Destination";
+"field.currency" = "Currency";
+"field.budget" = "Budget";
+"field.startDate" = "Start date";
+"field.endDate" = "End date";
+"field.notes" = "Notes";
+"map.viewOnMap" = "View on map";
+"trip.destination" = "Destination";
+"trip.dates" = "Dates";
+"trip.itinerary" = "Itinerary";
+"trip.delete.confirmTitle" = "Delete trip?";
+"trip.delete.confirmMessage" = "\"%@\" will be deleted along with all of its activities.";
+
+/* Activity categories (dynamic ActivityCategory.localizationKey) */
+"activity.category.sightseeing" = "Sightseeing";
+"activity.category.food" = "Food & drink";
+"activity.category.transport" = "Transport";
+"activity.category.lodging" = "Lodging";
+"activity.category.adventure" = "Adventure";
+"activity.category.shopping" = "Shopping";
+"activity.category.other" = "Other";
+
+/* Itinerary form fields */
+"activity.add" = "Add activity";
+"activity.category" = "Category";
+"field.activityTitle" = "Activity title";
+"field.date" = "Date";
+"field.description" = "Description";
+"field.location" = "Location";
+"field.time" = "Time";
+
+/* Additional profile, settings and theme labels */
+"action.logout" = "Log out";
+"app.name" = "TripMate";
+"profile.editName" = "Edit name";
+"profile.logout.confirmMessage" = "You will need to sign in again to sync your trips.";
+"profile.logout.confirmTitle" = "Log out of TripMate?";
+"settings.about.body" = "TripMate 1.0 — a student travel planner built with SwiftUI, Firebase and real open APIs.";
+"settings.language.ar" = "Arabic";
+"settings.language.en" = "English";
+"settings.language.fr" = "French";
+"settings.notifications.enabled" = "Enable notifications";
+"settings.notifications.tripReminders" = "Trip reminders";
+"settings.notifications.weatherAlerts" = "Weather alerts";
+"settings.reset.send" = "Send reset link";
+"settings.theme.dark" = "Dark";
+"settings.theme.light" = "Light";
+"settings.theme.system" = "System";

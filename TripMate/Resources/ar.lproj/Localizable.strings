@@ -1,0 +1,281 @@
+/* TripMate — الترجمة العربية.
+   المفاتيح متطابقة في الملفات الثلاثة en/fr/ar. */
+
+/* التطبيق / الإعداد */
+"app.tagline" = "خطّط بذكاءٍ أكبر. سافر بشكلٍ أفضل.";
+"setup.title" = "مطلوب إعداد التطبيق";
+"setup.body" = "يحتاج تريب ميت إلى بعض خطوات الإعداد قبل أن يتمكن من العمل.";
+"setup.step1" = "أنشئ مشروع Firebase ونزّل ملف GoogleService-Info.plist.";
+"setup.step2" = "أضف الملف إلى هدف التطبيق وفعّل تسجيل الدخول بالبريد الإلكتروني وكلمة المرور ومع Google.";
+"setup.step3" = "انشر قواعد Firestore والفهارس من مجلد firebase.";
+"setup.step4" = "أضف مخطط URL المعكوس لتسجيل الدخول مع Google إلى Info.plist.";
+"setup.note" = "بعد إكمال هذه الخطوات، أعد بناء التطبيق وشغّله.";
+
+/* التبويبات */
+"tab.home" = "الرئيسية";
+"tab.explore" = "استكشف";
+"tab.trips" = "الرحلات";
+"tab.favorites" = "المفضلة";
+"tab.profile" = "الملف الشخصي";
+
+/* المصادقة */
+"auth.forgotPassword" = "هل نسيت كلمة المرور؟";
+"auth.google" = "المتابعة باستخدام Google";
+"auth.hasAccount" = "لديك حساب بالفعل؟ سجّل الدخول";
+"auth.noAccount" = "ليس لديك حساب؟ أنشئ حسابًا";
+"auth.or" = "أو";
+"register.title" = "إنشاء حساب";
+"register.subtitle" = "أنشئ حسابك لتبدأ التخطيط.";
+"register.passwordHint" = "استخدم 6 أحرف على الأقل.";
+"field.email" = "البريد الإلكتروني";
+"field.password" = "كلمة المرور";
+"field.confirmPassword" = "تأكيد كلمة المرور";
+"field.fullName" = "الاسم الكامل";
+"action.login" = "تسجيل الدخول";
+"action.createAccount" = "إنشاء حساب";
+
+/* الشاشة الأولى */
+"onboarding.1.title" = "اكتشف العالم";
+"onboarding.1.body" = "تصفّح وجهات حقيقية من جميع أنحاء العالم.";
+"onboarding.2.title" = "خطّط بسهولة";
+"onboarding.2.body" = "أنشئ الرحلات والبرامج اليومية في دقائق.";
+"onboarding.3.title" = "استكشف على الخريطة";
+"onboarding.3.body" = "اعثر على الأماكن، وتحقق من الطقس، وسافر بثقة.";
+"onboarding.getStarted" = "ابدأ الآن";
+"action.skip" = "تخطي";
+"action.next" = "التالي";
+
+/* الرئيسية */
+"home.title" = "الرئيسية";
+"home.greeting" = "مرحبًا، %@";
+"home.subtitle" = "إلى أين ستأخذك مغامرتك القادمة؟";
+"home.popular" = "الوجهات الشائعة";
+"home.weather" = "الطقس";
+"home.weather.location" = "طقس %@";
+"home.upcomingTrips" = "الرحلات القادمة";
+"home.favorites" = "المفضلة المحفوظة";
+"home.quickActions" = "إجراءات سريعة";
+
+/* الاستكشاف */
+"explore.title" = "استكشف";
+"explore.searchPrompt" = "ابحث عن دولة أو عاصمة";
+"explore.noResults" = "لم يتم العثور على وجهات";
+"explore.noResults.body" = "جرّب بحثًا آخر أو امسح عوامل التصفية.";
+"filter.allRegions" = "كل المناطق";
+
+/* تفاصيل الوجهة */
+"destination.title" = "الوجهة";
+"destination.about" = "عن هذه الوجهة";
+"destination.capital" = "العاصمة";
+"destination.region" = "المنطقة";
+"destination.population" = "عدد السكان";
+"destination.currency" = "العملة";
+"destination.languages" = "اللغات";
+"destination.description.unavailable" = "الوصف غير متاح";
+"destination.coordinates.unavailable" = "الإحداثيات غير متاحة";
+
+/* الخريطة */
+"map.title" = "الخريطة";
+"map.searchPrompt" = "ابحث عن مكان";
+"map.noResults" = "لم يتم العثور على أماكن";
+"map.noResults.body" = "جرّب مصطلح بحث آخر.";
+"map.selectedTitle" = "المكان المحدد";
+"map.coordinates" = "الإحداثيات";
+"map.openDirections" = "فتح الاتجاهات";
+
+/* الرحلات */
+"trips.title" = "رحلاتي";
+"trip.create" = "إنشاء رحلة";
+"trip.edit" = "تعديل الرحلة";
+"trip.delete" = "حذف الرحلة";
+"trip.delete.confirm" = "هل تريد حذف هذه الرحلة؟ سيتم حذف جميع أنشطتها أيضًا.";
+"trip.status.title" = "حالة الرحلة";
+"trip.status.planned" = "مخططة";
+"trip.status.active" = "جارية";
+"trip.status.completed" = "مكتملة";
+"trip.duration" = "المدة";
+"trip.budget" = "الميزانية";
+"trip.notes" = "ملاحظات";
+"trip.activities" = "الأنشطة";
+"trip.map" = "عرض على الخريطة";
+
+/* البرنامج اليومي */
+"itinerary.title" = "البرنامج اليومي";
+"itinerary.add" = "إضافة نشاط";
+"itinerary.edit" = "تعديل النشاط";
+"itinerary.empty" = "لا توجد أنشطة مخططة بعد";
+"itinerary.time" = "الوقت";
+"itinerary.category" = "الفئة";
+"itinerary.location" = "الموقع";
+"itinerary.description" = "الوصف";
+"itinerary.date" = "التاريخ";
+"itinerary.dateRange" = "التواريخ";
+"itinerary.delete.confirm" = "هل تريد حذف هذا النشاط؟";
+
+/* المفضلة */
+"favorites.title" = "المفضلة لديّ";
+
+/* الملف الشخصي */
+"profile.title" = "الملف الشخصي";
+"profile.traveler" = "مسافر";
+"profile.edit" = "تعديل الملف الشخصي";
+"profile.save" = "حفظ التغييرات";
+"profile.logout" = "تسجيل الخروج";
+"profile.logout.confirm" = "هل أنت متأكد من رغبتك في تسجيل الخروج؟";
+"profile.trips" = "رحلاتي";
+"profile.favorites" = "المفضلة لديّ";
+"profile.settings" = "الإعدادات";
+
+/* الإعدادات */
+"settings.title" = "الإعدادات";
+"settings.appearance" = "المظهر";
+"settings.theme" = "السمة";
+"settings.language" = "اللغة";
+"settings.notifications" = "الإشعارات";
+"settings.tripReminders" = "تذكيرات الرحلات";
+"settings.weatherAlerts" = "تنبيهات الطقس";
+"settings.passwordReset" = "إعادة تعيين كلمة المرور";
+"settings.reset" = "إرسال رابط إعادة التعيين";
+"settings.reset.sent" = "تم إرسال بريد إعادة تعيين كلمة المرور.";
+"settings.logout" = "تسجيل الخروج";
+"settings.logout.confirm" = "هل أنت متأكد من رغبتك في تسجيل الخروج؟";
+"settings.about" = "عن تريب ميت";
+"settings.version" = "الإصدار";
+
+/* الإجراءات الشائعة */
+"action.save" = "حفظ";
+"action.cancel" = "إلغاء";
+"action.delete" = "حذف";
+"action.edit" = "تعديل";
+"action.close" = "إغلاق";
+"action.create" = "إنشاء";
+"action.done" = "تم";
+"action.back" = "رجوع";
+"action.share" = "مشاركة";
+"action.retry" = "إعادة المحاولة";
+"action.clear" = "مسح";
+"action.seeAll" = "عرض الكل";
+"action.explore" = "استكشف";
+"action.seeOnMap" = "عرض على الخريطة";
+"action.createTrip" = "إنشاء رحلة";
+"action.addFavorite" = "إضافة إلى المفضلة";
+"action.removeFavorite" = "إزالة من المفضلة";
+
+/* حالات التحميل والفراغ والأخطاء */
+"state.loading" = "جارٍ التحميل...";
+"state.loading.explore" = "جارٍ البحث عن وجهات...";
+"state.empty.explore" = "لا توجد وجهات لعرضها";
+"state.empty.home.title" = "لا يوجد شيء هنا بعد";
+"state.empty.home.body" = "تحقق من اتصالك بالإنترنت وحاول مرة أخرى.";
+"state.empty.trips" = "لا توجد رحلات بعد";
+"state.empty.trips.body" = "ابدأ التخطيط لرحلتك الأولى.";
+"state.empty.favorites" = "لا توجد مفضلة بعد";
+"state.empty.activities" = "لا توجد أنشطة بعد";
+"state.error.title" = "حدث خطأ ما";
+
+/* التحقق من المدخلات */
+"validation.name" = "أدخل حرفين على الأقل.";
+"validation.email" = "أدخل بريدًا إلكترونيًا صالحًا.";
+"validation.password" = "يجب أن تتكون كلمة المرور من 6 أحرف على الأقل.";
+"validation.password.match" = "كلمتا المرور غير متطابقتين.";
+"validation.password.required" = "أدخل كلمة المرور للمتابعة.";
+"validation.trip.title" = "أدخل عنوانًا للرحلة.";
+"validation.trip.destination" = "أدخل وجهة.";
+"validation.trip.dates" = "يجب أن يكون تاريخ الانتهاء بعد تاريخ البدء.";
+"validation.trip.budget" = "يجب أن تكون الميزانية رقمًا موجبًا.";
+"validation.activity.title" = "أدخل عنوانًا للنشاط.";
+"validation.activity.time" = "أدخل وقتًا لهذا النشاط.";
+"validation.activity.date" = "اختر اليوم أو تاريخًا لاحقًا.";
+"validation.activity.range" = "يجب أن يكون تاريخ النشاط ضمن تواريخ الرحلة.";
+
+/* الأخطاء */
+"error.firebase.notConfigured" = "لم يتم إعداد Firebase بعد. أضف GoogleService-Info.plist لإكمال الإعداد.";
+"error.google.unavailable" = "تسجيل الدخول مع Google غير متاح على هذا الجهاز.";
+"error.url" = "رابط الطلب غير صالح.";
+"error.response" = "أعاد الخادم استجابة غير صالحة.";
+"error.http" = "فشل الطلب برمز الحالة %d.";
+"error.decoding" = "تعذّر قراءة البيانات من الخادم.";
+"error.noData" = "لم يُعد الخادم أي بيانات.";
+"error.network" = "خطأ في الشبكة: %@";
+"error.unauthorized" = "سجّل الدخول للمتابعة.";
+"error.notFound" = "لم نتمكن من العثور على ما تبحث عنه.";
+
+/* الطقس (رموز WMO) */
+"weather.current" = "الطقس الحالي";
+"weather.feelsLike" = "الإحساس بالحرارة";
+"weather.humidity" = "الرطوبة";
+"weather.wind" = "الرياح";
+"weather.unavailable" = "الطقس غير متاح";
+"weather.clear" = "سماء صافية";
+"weather.partlyCloudy" = "غائم جزئيًا";
+"weather.overcast" = "غائم";
+"weather.fog" = "ضباب";
+"weather.drizzle" = "رذاذ";
+"weather.rain" = "مطر";
+"weather.snow" = "ثلج";
+"weather.showers" = "زخات مطر";
+"weather.thunderstorm" = "عاصفة رعدية";
+"weather.thunderstormHail" = "عاصفة رعدية مع بَرَد";
+"weather.unknown" = "أحوال غير معروفة";
+
+/* الإشعارات */
+"notification.trip.title" = "رحلة قادمة";
+"notification.trip.body" = "رحلتك «%@» تقترب قريبًا.";
+
+/* تفاصيل الوجهة وحقول نموذج الرحلة */
+"action.ok" = "موافق";
+"destination.summary" = "نظرة عامة";
+"destination.createTrip" = "خطّط لرحلة إلى هنا";
+"destination.notAvailable" = "غير متاح";
+"destination.facts" = "معلومات سريعة";
+"destination.coordinates" = "الإحداثيات";
+"destination.currencies" = "العملات";
+"field.tripTitle" = "عنوان الرحلة";
+"field.destination" = "الوجهة";
+"field.currency" = "العملة";
+"field.budget" = "الميزانية";
+"field.startDate" = "تاريخ البدء";
+"field.endDate" = "تاريخ الانتهاء";
+"field.notes" = "ملاحظات";
+"map.viewOnMap" = "عرض على الخريطة";
+"trip.destination" = "الوجهة";
+"trip.dates" = "التواريخ";
+"trip.itinerary" = "البرنامج اليومي";
+"trip.delete.confirmTitle" = "حذف الرحلة؟";
+"trip.delete.confirmMessage" = "سيتم حذف «%@» مع جميع أنشطته.";
+
+/* فئات الأنشطة (مفتاح ديناميكي ActivityCategory.localizationKey) */
+"activity.category.sightseeing" = "معالم سياحية";
+"activity.category.food" = "طعام وشراب";
+"activity.category.transport" = "مواصلات";
+"activity.category.lodging" = "إقامة";
+"activity.category.adventure" = "مغامرة";
+"activity.category.shopping" = "تسوّق";
+"activity.category.other" = "أخرى";
+
+/* حقول نموذج النشاط */
+"activity.add" = "إضافة نشاط";
+"activity.category" = "الفئة";
+"field.activityTitle" = "عنوان النشاط";
+"field.date" = "التاريخ";
+"field.description" = "الوصف";
+"field.location" = "الموقع";
+"field.time" = "الوقت";
+
+/* تسميات إضافية: الملف الشخصي والإعدادات والمظهر */
+"action.logout" = "تسجيل الخروج";
+"app.name" = "TripMate";
+"profile.editName" = "تعديل الاسم";
+"profile.logout.confirmMessage" = "ستحتاج إلى تسجيل الدخول مرة أخرى لمزامنة رحلاتك.";
+"profile.logout.confirmTitle" = "تسجيل الخروج من TripMate؟";
+"settings.about.body" = "TripMate 1.0 — مخطط رحلات تعليمي مبني باستخدام SwiftUI وFirebase وواجهات برمجة مفتوحة حقيقية.";
+"settings.language.ar" = "العربية";
+"settings.language.en" = "الإنجليزية";
+"settings.language.fr" = "الفرنسية";
+"settings.notifications.enabled" = "تفعيل الإشعارات";
+"settings.notifications.tripReminders" = "تذكيرات الرحلات";
+"settings.notifications.weatherAlerts" = "تنبيهات الطقس";
+"settings.reset.send" = "إرسال رابط إعادة التعيين";
+"settings.theme.dark" = "داكن";
+"settings.theme.light" = "فاتح";
+"settings.theme.system" = "النظام";
