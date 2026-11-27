@@ -1,16 +1,18 @@
 import SwiftUI
 
 extension Color {
-    static let brandPrimary = Color("Primary")
-    static let brandSecondary = Color("Secondary")
-    static let brandAccent = Color("Accent")
-    static let appBackground = Color("Background")
-    static let surface = Color("Surface")
-    static let textPrimary = Color("TextPrimary")
-    static let textSecondary = Color("TextSecondary")
-    static let divider = Color("Divider")
-    static let success = Color("Success")
-    static let danger = Color("Error")
+    // Asset names use a TM prefix so Xcode's generated asset symbols (Color.tmPrimary,
+    // Color.tmSurface, ...) cannot collide with these public aliases.
+    static let brandPrimary = Color("TMPrimary")
+    static let brandSecondary = Color("TMSecondary")
+    static let brandAccent = Color("TMAccent")
+    static let appBackground = Color("TMAppBackground")
+    static let surface = Color("TMSurface")
+    static let textPrimary = Color("TMTextPrimary")
+    static let textSecondary = Color("TMTextSecondary")
+    static let divider = Color("TMDivider")
+    static let success = Color("TMSuccess")
+    static let danger = Color("TMDanger")
 }
 
 extension Font {

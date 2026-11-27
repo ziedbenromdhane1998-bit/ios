@@ -24,23 +24,25 @@ final class AppContainer: ObservableObject {
     @Published var auth: AuthViewModel!
 
     init(
-        authService: AuthServing = AuthService(),
-        firestoreService: FirestoreServing = FirestoreService(),
-        countriesService: CountriesService = .shared,
-        weatherService: WeatherService = .shared,
-        photoService: DestinationPhotoService = .shared,
-        imageCache: ImageCache = .shared,
-        notificationService: NotificationService = .shared,
-        adService: AdService = AdService()
+        authService: AuthServing? = nil,
+        firestoreService: FirestoreServing? = nil,
+        countriesService: CountriesService? = nil,
+        weatherService: WeatherService? = nil,
+        photoService: DestinationPhotoService? = nil,
+        imageCache: ImageCache? = nil,
+        notificationService: NotificationService? = nil,
+        adService: AdService? = nil
     ) {
-        self.authService = authService
-        self.firestoreService = firestoreService
-        self.countriesService = countriesService
-        self.weatherService = weatherService
-        self.photoService = photoService
-        self.imageCache = imageCache
-        self.notificationService = notificationService
-        self.adService = adService
+        // Default values are created here, inside the @MainActor initializer, so no
+        // main-actor-isolated singleton or initializer is referenced from a nonisolated context.
+        self.authService = authService ?? AuthService()
+        self.firestoreService = firestoreService ?? FirestoreService()
+        self.countriesService = countriesService ?? .shared
+        self.weatherService = weatherService ?? .shared
+        self.photoService = photoService ?? .shared
+        self.imageCache = imageCache ?? .shared
+        self.notificationService = notificationService ?? .shared
+        self.adService = adService ?? AdService()
         self.themePreferences = ThemePreferences()
         self.languageManager = LanguageManager()
         self.notificationPreferences = NotificationPreferences()

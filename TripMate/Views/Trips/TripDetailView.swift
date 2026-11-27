@@ -198,7 +198,7 @@ private struct DetailRow: View {
     let value: String
 
     var body: some View {
-        HStack(alignment: .firstBaseline, spacing: 12) {
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
             Text(label)
                 .font(.tmCaption)
                 .foregroundStyle(Color.textSecondary)

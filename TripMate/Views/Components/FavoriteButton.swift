@@ -13,7 +13,7 @@ struct FavoriteButton: View {
                 .foregroundStyle(isFavorite ? Color.brandAccent : Color.textSecondary)
                 .symbolEffect(.bounce, value: isFavorite)
                 .frame(width: 44, height: 44)
-                .background(.ultraThinMaterial, in: Circle())
+                .background(Circle().fill(.ultraThinMaterial))
         }
         .accessibilityLabel(isFavorite ? L10n["action.removeFavorite"] : L10n["action.addFavorite"])
     }

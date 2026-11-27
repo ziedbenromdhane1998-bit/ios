@@ -54,7 +54,7 @@ final class FirestoreService: FirestoreServing {
     }
 
     func saveProfile(_ profile: UserProfile) async throws {
-        try await userDocument(profile.id).setData(from: profile, merge: true)
+        try userDocument(profile.id).setData(from: profile, merge: true)
     }
 
     func favorites(uid: String) async throws -> [FavoriteDestination] {
@@ -65,7 +65,7 @@ final class FirestoreService: FirestoreServing {
     func addFavorite(uid: String, favorite: FavoriteDestination) async throws {
         guard !favorite.destinationID.isEmpty else { throw AppError.notFound }
         let ref = try favoritesCollection(uid).document(favorite.destinationID)
-        try await ref.setData(from: favorite, merge: true)
+        try ref.setData(from: favorite, merge: true)
     }
 
     func removeFavorite(uid: String, destinationID: String) async throws {
@@ -84,11 +84,11 @@ final class FirestoreService: FirestoreServing {
 
     func createTrip(uid: String, trip: Trip) async throws {
         let ref = try tripsCollection(uid).document(trip.id)
-        try await ref.setData(from: trip, merge: false)
+        try ref.setData(from: trip, merge: false)
     }
 
     func updateTrip(uid: String, trip: Trip) async throws {
-        try await tripsCollection(uid).document(trip.id).setData(from: trip, merge: true)
+        try tripsCollection(uid).document(trip.id).setData(from: trip, merge: true)
     }
 
     func deleteTrip(uid: String, tripID: String) async throws {
@@ -107,11 +107,11 @@ final class FirestoreService: FirestoreServing {
 
     func addActivity(uid: String, tripID: String, activity: Activity) async throws {
         let ref = try activitiesCollection(uid, tripID).document(activity.id)
-        try await ref.setData(from: activity, merge: false)
+        try ref.setData(from: activity, merge: false)
     }
 
     func updateActivity(uid: String, tripID: String, activity: Activity) async throws {
-        try await activitiesCollection(uid, tripID).document(activity.id).setData(from: activity, merge: true)
+        try activitiesCollection(uid, tripID).document(activity.id).setData(from: activity, merge: true)
     }
 
     func deleteActivity(uid: String, tripID: String, activityID: String) async throws {

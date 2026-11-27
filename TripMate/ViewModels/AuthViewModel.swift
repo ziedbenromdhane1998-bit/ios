@@ -26,7 +26,7 @@ final class AuthViewModel: ObservableObject {
         }
     }
 
-    deinit { listener.map { Auth.removeStateDidChangeListener($0) } }
+    deinit { listener.map { Auth.auth().removeStateDidChangeListener($0) } }
 
     func register(name: String, email: String, password: String, confirmPassword: String? = nil) async -> Bool {
         clearError()

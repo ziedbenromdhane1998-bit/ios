@@ -2,7 +2,7 @@ import Foundation
 
 @MainActor
 final class SettingsViewModel: ObservableObject {
-    @Published var resetEmail: String { didSet { errorMessage = nil } }
+    @Published var resetEmail: String = "" { didSet { errorMessage = nil } }
     @Published var errorMessage: String?
     @Published var infoMessage: String?
     @Published var isSendingReset = false

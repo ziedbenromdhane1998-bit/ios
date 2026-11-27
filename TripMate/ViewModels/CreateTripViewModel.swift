@@ -23,8 +23,10 @@ final class CreateTripViewModel: ObservableObject {
         self.editingTrip = trip
         if let trip {
             title = trip.title
-            destination = trip.destination
-            destinationID = trip.destinationID
+            // `destination` is also the initializer's parameter name; use `self.` to
+            // assign the published property instead of the immutable parameter.
+            self.destination = trip.destination
+            self.destinationID = trip.destinationID
             startDate = trip.startDate
             endDate = trip.endDate
             budget = String(format: "%.2f", trip.budget)

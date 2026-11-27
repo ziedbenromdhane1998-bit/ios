@@ -79,7 +79,7 @@ The app is usable with partially failed external APIs: a failed weather request 
 
 ## Themes
 
-`ThemeMode` maps `.system`, `.light`, `.dark` to an optional `ColorScheme` applied by `RootView.preferredColorScheme`. Named color assets in `Assets.xcassets` provide both any and dark values for `Background`, `Surface`, `TextPrimary`, `TextSecondary` and `Divider`; brand colors (`Primary`, `Secondary`, `Accent`) and status colors (`Success`, `Error`) use a single sRGB value. `DesignSystem.swift` exposes these as `Color` and `Font` conveniences plus reusable card/button/state components.
+`ThemeMode` maps `.system`, `.light`, `.dark` to an optional `ColorScheme` applied by `RootView.preferredColorScheme`. Named color assets in `Assets.xcassets` are prefixed with `TM` (`TMAppBackground`, `TMSurface`, `TMTextPrimary`, `TMTextSecondary`, `TMDivider`) so Xcode's generated asset symbols cannot collide with the `Color` aliases in `DesignSystem.swift`. The background/text/divider assets provide any and dark values; brand colors (`TMPrimary`, `TMSecondary`, `TMAccent`) and status colors (`TMSuccess`, `TMDanger`) use a single sRGB value. `DesignSystem.swift` exposes stable `Color.surface`, `Color.brandPrimary`, etc. aliases plus reusable card/button/state components.
 
 ## Advertising placement
 

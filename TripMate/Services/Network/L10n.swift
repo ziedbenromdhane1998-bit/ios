@@ -7,10 +7,9 @@ enum L10n {
     static subscript(key: String) -> String {
         let language = LanguagePreferences.currentLanguage
         if let path = Bundle.main.path(forResource: language.rawValue, ofType: "lproj"),
-           let bundle = Bundle(path: path),
-           let translated = bundle.localizedString(forKey: key, value: nil, table: "Localizable"),
-           translated != key {
-            return translated
+           let bundle = Bundle(path: path) {
+            let translated = bundle.localizedString(forKey: key, value: nil, table: "Localizable")
+            if translated != key { return translated }
         }
         // Fallback keeps the UI readable while a translation is being added.
         return key.replacingOccurrences(of: ".", with: " ").capitalized

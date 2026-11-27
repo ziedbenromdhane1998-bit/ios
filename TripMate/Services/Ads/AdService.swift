@@ -36,13 +36,16 @@ final class AdService: NSObject, FullScreenContentDelegate, ObservableObject {
             preload()
             return false
         }
+        guard let controller = UIApplication.shared.topViewController else {
+            return false
+        }
         do {
-            try interstitial.canPresent(from: UIApplication.shared.topViewController())
+            try interstitial.canPresent(from: controller)
         } catch {
             preload()
             return false
         }
-        interstitial.present(from: UIApplication.shared.topViewController())
+        interstitial.present(from: controller)
         return true
     }
 

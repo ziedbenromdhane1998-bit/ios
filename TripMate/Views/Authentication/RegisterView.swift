@@ -46,13 +46,15 @@ struct RegisterView: View {
                     .tmCard()
 
                     PrimaryButton(title: L10n["action.createAccount"], isLoading: auth.isBusy) {
-                        let success = await auth.register(
-                            name: name,
-                            email: email,
-                            password: password,
-                            confirmPassword: confirmPassword
-                        )
-                        if success { dismiss() }
+                        Task {
+                            let success = await auth.register(
+                                name: name,
+                                email: email,
+                                password: password,
+                                confirmPassword: confirmPassword
+                            )
+                            if success { dismiss() }
+                        }
                     }
 
                     Button(L10n["auth.hasAccount"]) { dismiss() }

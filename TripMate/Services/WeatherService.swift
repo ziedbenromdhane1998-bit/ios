@@ -31,7 +31,7 @@ final class WeatherService {
         guard let url = components.url else { throw AppError.invalidURL }
 
         let response: OpenMeteoResponse = try await http.decoded(OpenMeteoResponse.self, from: url)
-        let forecast = response.daily.map { daily in
+        let forecast: [DailyForecast] = response.daily.map { daily in
             let formatter = DateFormatter()
             formatter.dateFormat = "yyyy-MM-dd"
             formatter.locale = Locale(identifier: "en_US_POSIX")
