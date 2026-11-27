@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>_COMMENT</key>
+	<string>PLACEHOLDER TEMPLATE - NOT REAL CREDENTIALS. Replace every REPLACE_WITH_ value with the values downloaded from Firebase console (GoogleService-Info.plist), add this file to the TripMate app target, and update the Google Sign-In URL scheme in TripMate/Info.plist with the REVERSED_CLIENT_ID. Do not commit real credentials.</string>
+	<key>API_KEY</key>
+	<string>REPLACE_WITH_FIREBASE_API_KEY</string>
+	<key>PROJECT_ID</key>
+	<string>REPLACE_WITH_FIREBASE_PROJECT_ID</string>
+	<key>GOOGLE_APP_ID</key>
+	<string>REPLACE_WITH_FIREBASE_GOOGLE_APP_ID</string>
+	<key>CLIENT_ID</key>
+	<string>REPLACE_WITH_GOOGLE_OAUTH_CLIENT_ID</string>
+	<key>REVERSED_CLIENT_ID</key>
+	<string>REPLACE_WITH_REVERSED_OAUTH_CLIENT_ID</string>
+	<key>BUNDLE_ID</key>
+	<string>REPLACE_WITH_APP_BUNDLE_IDENTIFIER</string>
+	<key>DATABASE_URL</key>
+	<string>REPLACE_WITH_FIRESTORE_DATABASE_URL</string>
+	<key>STORAGE_BUCKET</key>
+	<string>REPLACE_WITH_FIREBASE_STORAGE_BUCKET</string>
+	<key>IS_GCM_ENABLED</key>
+	<true/>
+</dict>
+</plist>

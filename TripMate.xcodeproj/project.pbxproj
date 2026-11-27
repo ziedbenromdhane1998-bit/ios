@@ -1,0 +1,937 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		F00C45FD35CB0F9C5F764F07 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FB6CDB6E5D160E013280D3C6 /* TripMate.app */,
+
+				FE02A90D9643568EA39115CF /* TripMateTests.xctest */,
+			);
+			path = "Products";
+			sourceTree = "<group>";
+		};
+		F0126179D7075F09957E2293 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = F5A80EBEB9636FB0E9A7E3C9 /* GoogleSignIn */; };
+		F01A3C5142F5F1D1BD98EB15 /* AppContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = F43A60F4B02B75E98F9CC4A9 /* AppContainer.swift */; };
+		F0347E77F08972A3F052C380 /* WeatherInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = F55363A058E927D866AF03F6 /* WeatherInfo.swift */; };
+		F03B5A24E19D20744E267F0D /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7CAD6D28479CBF802119921 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		F043F3E9CD386AE95C95E644 /* DestinationPhotoService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F12EDC45E1DAAE6933130A62 /* DestinationPhotoService.swift */; };
+		F04C0A3B03D72C33880BDA06 /* TripsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDE9E78BA2A93D784302A4B0 /* TripsViewModel.swift */; };
+		F04F01CDFEDEB764F6AB8CEF /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F618DFF514943E8941CF8DCB /* HomeViewModel.swift */; };
+		F064C86E1F6397232A534827 /* SettingsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE4B2128776B6ADC0A486490 /* SettingsViewModel.swift */; };
+		F06B6A15813AE62FDCFE7442 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = Accent;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "TripMate/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tripmate.student.TripMate";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		F09F5FECD8B6BFF59D63CCAD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F8430E3122A55C6FE7F72E3E /* Assets.xcassets */; };
+		F0BE74C31E4602C2D281F390 /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F42CA0312BE1D3F517F75401 /* OnboardingViewModel.swift */; };
+		F0FDEFC4302813C22AF141CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tripmate.student.TripMateTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TripMate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TripMate";
+			};
+			name = Debug;
+		};
+		F1211F13F9085994DF25741B /* ItineraryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItineraryViewModel.swift"; sourceTree = "<group>"; };
+		F12D04D787E90C9B967248BF /* Build configuration list for PBXProject "TripMate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F73BFC4993D558C2844970A5 /* Debug */,
+				F3C5BC6FE1E438E679FB7F74 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F12EDC45E1DAAE6933130A62 /* DestinationPhotoService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DestinationPhotoService.swift"; sourceTree = "<group>"; };
+		F146EB9273DB9DC1B5E87313 /* AppLanguage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppLanguage.swift"; sourceTree = "<group>"; };
+		F147C4662444631333629C1A /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7CAD6D28479CBF802119921 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		F14ADE684806E6BB9C7619FF /* ar.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder.lproj; path = "ar.lproj"; sourceTree = "<group>"; };
+		F16BE169C491F30482B88076 /* RegisterView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F4BE1AC27D901B5D6B761EA7 /* RegisterView.swift */; };
+		F174A75C3DF658FF8BF3CAFA /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeView.swift"; sourceTree = "<group>"; };
+		F18A0894C1708B90368A4E01 /* Preferences.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7AE47C8E01A81CEBA523688 /* Preferences.swift */; };
+		F1A63E3E4F31C87392637968 /* ImageCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B808284958E9B617A549C2 /* ImageCache.swift */; };
+		F1A8B735132C610A6943D6D2 /* FavoritesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FavoritesViewModel.swift"; sourceTree = "<group>"; };
+		F1BD1A390F4FA69A51E65CEE /* Trip.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Trip.swift"; sourceTree = "<group>"; };
+		F1F18F868FF426FDE939BB81 /* BannerAdView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDABCA841BC34EC87D987B77 /* BannerAdView.swift */; };
+		F1F28C4B8AAE7FDA5C0DDC7B /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				F9F7E9EAB1568DC7C142C113 /* SettingsView.swift */,
+			);
+			path = "Settings";
+			sourceTree = "<group>";
+		};
+		F23A0A7672FC5B209ADCD6CC /* MapScreenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MapScreenView.swift"; sourceTree = "<group>"; };
+		F23E1BBCB859E46D910D766D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				F8BB2C1FF1462BC7BD85DBFB /* OnboardingView.swift */,
+
+				F40C9616DD934B7DD17E07C9 /* SplashView.swift */,
+			);
+			path = "Onboarding";
+			sourceTree = "<group>";
+		};
+		F26E99B45E18991C235E1D43 /* Ads */ = {
+			isa = PBXGroup;
+			children = (
+				F723C3E3496FDB87B64BCE1F /* AdService.swift */,
+			);
+			path = "Ads";
+			sourceTree = "<group>";
+		};
+		F271848498EEEF9B5F2D42EB /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainTabView.swift"; sourceTree = "<group>"; };
+		F274CE934ACB89DE4B1BAA0D /* WeatherService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherService.swift"; sourceTree = "<group>"; };
+		F277BE7AD4B78EB1F9480353 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileViewModel.swift"; sourceTree = "<group>"; };
+		F2862B9C64B9AA2C5D121DEC /* L10n.swift in Sources */ = {isa = PBXBuildFile; fileRef = F579DD1502C1B1319AEDD611 /* L10n.swift */; };
+		F29BA1727247819F9EC70058 /* CreateTripViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92B6F105F9A1DBA659F35CA /* CreateTripViewModel.swift */; };
+		F29C7B681C8D62CBAC94D51C /* TripMate */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F32995943DE67267A65D32CA /* Build configuration list for PBXNativeTarget "TripMate" */;
+			buildPhases = (
+				F8682261519D15BD64A9E5D3 /* Sources */,
+				FF001BC2AF9EB5498B336075 /* Frameworks */,
+				FE28FAD8F60ECDED9B4AD087 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TripMate;
+			packageProductDependencies = (
+				F147C4662444631333629C1A /* FirebaseCore */,
+				F528C401C34C3045570C1E71 /* FirebaseAuth */,
+				F03B5A24E19D20744E267F0D /* FirebaseFirestore */,
+				F5A80EBEB9636FB0E9A7E3C9 /* GoogleSignIn */,
+				FFD7AE25384655068D895573 /* GoogleMobileAds */,
+			);
+			productName = TripMate;
+			productReference = FB6CDB6E5D160E013280D3C6 /* TripMate.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F2BD6B9B82414E6AB1198F13 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2CCCC5E48D85F4A5651F6B3 /* WeatherCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherCardView.swift"; sourceTree = "<group>"; };
+		F2F4992B5DFB696CFED2491E /* Authentication */ = {
+			isa = PBXGroup;
+			children = (
+				F7884825134FA67284CEED5C /* AuthFlowView.swift */,
+
+				FA0CA7D217E6A5B852D46813 /* LoginView.swift */,
+
+				F4BE1AC27D901B5D6B761EA7 /* RegisterView.swift */,
+			);
+			path = "Authentication";
+			sourceTree = "<group>";
+		};
+		F2FD56B2A59455ED86EC4C33 /* FavoriteButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = FD703B8B1B93F5A0AC2D6135 /* FavoriteButton.swift */; };
+		F2FFFAC42323323EBBF45832 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0CA7D217E6A5B852D46813 /* LoginView.swift */; };
+		F307B455E0DFEBD7072E6D0F /* NotificationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F32C32E5A5BCAC71F5FBBAAE /* NotificationService.swift */; };
+		F326850797AF11A5B5DFF676 /* Destination.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9B61C26E6270A7CE3C96842 /* Destination.swift */; };
+		F32995943DE67267A65D32CA /* Build configuration list for PBXNativeTarget "TripMate" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FCC982C4F58FE5F6D2B2680C /* Debug */,
+				F06B6A15813AE62FDCFE7442 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F32C32E5A5BCAC71F5FBBAAE /* NotificationService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "NotificationService.swift"; sourceTree = "<group>"; };
+		F3310B5EA0F5E02281A02434 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F2F4992B5DFB696CFED2491E /* Authentication */,
+
+				F784C05F1AE1E74BF5C9CFD3 /* Components */,
+
+				F92A0FD7CE11E445750A322B /* Explore */,
+
+				FE1799B78E9AACC7384FA2A6 /* Favorites */,
+
+				FC06FA1DB83A32DC11C36AD8 /* Home */,
+
+				F8AB4120AD84554653FD03E5 /* Map */,
+
+				F23E1BBCB859E46D910D766D /* Onboarding */,
+
+				FD3B01587AE6D20CB913A174 /* Profile */,
+
+				F1F28C4B8AAE7FDA5C0DDC7B /* Settings */,
+
+				F395DD4BDE01CDA7ED6814EB /* Trips */,
+
+				F3B8D456F13F068A4D436FFC /* ConfigurationRequiredView.swift */,
+
+				F271848498EEEF9B5F2D42EB /* MainTabView.swift */,
+
+				FF5B6FD8E8B40E4E338275BF /* RootView.swift */,
+			);
+			path = "Views";
+			sourceTree = "<group>";
+		};
+		F37A5BA02C88839B20FB821D /* fr.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder.lproj; path = "fr.lproj"; sourceTree = "<group>"; };
+		F38536B03297D3805846510B /* UserModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDB56295E6B75E4E530DDE24 /* UserModels.swift */; };
+		F385AAFF397BEF0A34E534E0 /* DestinationDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF6CA021355F5FB37E5569E4 /* DestinationDetailView.swift */; };
+		F3904126FD3F0953B736AC0F /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthViewModel.swift"; sourceTree = "<group>"; };
+		F395DD4BDE01CDA7ED6814EB /* Trips */ = {
+			isa = PBXGroup;
+			children = (
+				FB644166399E7DD4E806268A /* CreateTripView.swift */,
+
+				FF3F72005DB32619225649D3 /* ItineraryView.swift */,
+
+				FBA7CEC64EC78470D560DD96 /* TripDetailView.swift */,
+
+				F5A4829CC006463F266E92F6 /* TripsView.swift */,
+			);
+			path = "Trips";
+			sourceTree = "<group>";
+		};
+		F3B808284958E9B617A549C2 /* ImageCache.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ImageCache.swift"; sourceTree = "<group>"; };
+		F3B8C15B3BE0BD93822B30E1 /* ExploreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExploreViewModel.swift"; sourceTree = "<group>"; };
+		F3B8D456F13F068A4D436FFC /* ConfigurationRequiredView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConfigurationRequiredView.swift"; sourceTree = "<group>"; };
+		F3C5BC6FE1E438E679FB7F74 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = s;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = RELEASE;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F3FAE29F39CDF3FE41703470 /* TripsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5A4829CC006463F266E92F6 /* TripsView.swift */; };
+		F4094C6EAA3F2DEBE900ED09 /* FirestoreService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC2370BC9E87366F55D628A5 /* FirestoreService.swift */; };
+		F40C9616DD934B7DD17E07C9 /* SplashView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SplashView.swift"; sourceTree = "<group>"; };
+		F40D7B0359AD168B65F91CC5 /* Validation.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9BA318E93625BB79890D353 /* Validation.swift */; };
+		F40E458875A3082F3DD74B68 /* ThemeMode.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ThemeMode.swift"; sourceTree = "<group>"; };
+		F40FE53F85A1014D45EB58B7 /* DesignSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = F84753215B9AA90BBDF4A08A /* DesignSystem.swift */; };
+		F42CA0312BE1D3F517F75401 /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnboardingViewModel.swift"; sourceTree = "<group>"; };
+		F43A60F4B02B75E98F9CC4A9 /* AppContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppContainer.swift"; sourceTree = "<group>"; };
+		F443D1DFB2ADCD869D7A3D7A /* MapViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MapViewModel.swift"; sourceTree = "<group>"; };
+		F45D759C4FA8436BE05FD96F /* Activity.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEEE414E00A11B58FF6A8305 /* Activity.swift */; };
+		F46E570AB078D67C7D320C42 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F43A60F4B02B75E98F9CC4A9 /* AppContainer.swift */,
+
+				FDD0542F518D2E84FCABEAA3 /* AppDelegate.swift */,
+
+				FBC2C1F59F193A3DE45D6A8C /* TripMateApp.swift */,
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+		F482D5E95A2D34349D089C3B /* en.lproj */ = {isa = PBXFileReference; lastKnownFileType = folder.lproj; path = "en.lproj"; sourceTree = "<group>"; };
+		F494A1C74F38AAECC8CC30EB /* UIKitBridge.swift in Sources */ = {isa = PBXBuildFile; fileRef = F69FDBE37F181CDF9A4E6146 /* UIKitBridge.swift */; };
+		F499EEC0F94353B9609A8E1B /* TripDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBA7CEC64EC78470D560DD96 /* TripDetailView.swift */; };
+		F4BE1AC27D901B5D6B761EA7 /* RegisterView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RegisterView.swift"; sourceTree = "<group>"; };
+		F4C9AD4FE06C84AA7DE05289 /* TripDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB4A398B0287342D0FC70AD4 /* TripDetailViewModel.swift */; };
+		F4EB412406AB26CEC4B97013 /* CountriesService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F89695AEBBDD3A23EA26155A /* CountriesService.swift */; };
+		F4F14B173B5FB5CA7D81650E /* TripMate */ = {
+			isa = PBXGroup;
+			children = (
+				F46E570AB078D67C7D320C42 /* App */,
+
+				FB644B73323EFE2D994914AB /* Configuration */,
+
+				FC11B2347F2D34D9ED69624D /* Models */,
+
+				FE96D190D3431591FDEF06B2 /* Resources */,
+
+				F94112CCBE5FB62CA4845803 /* Services */,
+
+				FCBF3D0DF00F369DC4DB4892 /* ViewModels */,
+
+				F3310B5EA0F5E02281A02434 /* Views */,
+
+				FF6D58D99EE1D3B8C645CD4A /* Info.plist */,
+			);
+			path = "TripMate";
+			sourceTree = "<group>";
+		};
+		F528C401C34C3045570C1E71 /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7CAD6D28479CBF802119921 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		F53AF8D5F7E65F31A2D6DE7C /* AuthFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7884825134FA67284CEED5C /* AuthFlowView.swift */; };
+		F55363A058E927D866AF03F6 /* WeatherInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherInfo.swift"; sourceTree = "<group>"; };
+		F579DD1502C1B1319AEDD611 /* L10n.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "L10n.swift"; sourceTree = "<group>"; };
+		F58215C2AD01E51379F81025 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthService.swift"; sourceTree = "<group>"; };
+		F58CBBA12552E0FE46A50760 /* SplashView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40C9616DD934B7DD17E07C9 /* SplashView.swift */; };
+		F58D0A93A5F7F4F8D59D056F /* MapScreenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F23A0A7672FC5B209ADCD6CC /* MapScreenView.swift */; };
+		F591FA794D79C9C56F4B93EF /* AppLanguage.swift in Sources */ = {isa = PBXBuildFile; fileRef = F146EB9273DB9DC1B5E87313 /* AppLanguage.swift */; };
+		F5A4829CC006463F266E92F6 /* TripsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TripsView.swift"; sourceTree = "<group>"; };
+		F5A80EBEB9636FB0E9A7E3C9 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F9F58522D6830E276C7567E4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		F5C12D1809BA0D749EF8676C /* RemoteImageView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RemoteImageView.swift"; sourceTree = "<group>"; };
+		F5CB98F9BCFE17867AEB69E4 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF5B6FD8E8B40E4E338275BF /* RootView.swift */; };
+		F6137A6F58D979B3DA500C29 /* Build configuration list for PBXNativeTarget "TripMateTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F0FDEFC4302813C22AF141CA /* Debug */,
+				F779A6DE1C6EB04ECC0A3779 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F618DFF514943E8941CF8DCB /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HomeViewModel.swift"; sourceTree = "<group>"; };
+		F6684744B657B7D6BA7ACC7E /* FavoritesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6F1B556FC78C8425B5D016 /* FavoritesView.swift */; };
+		F67C8A4964387EF72691D91C /* ItineraryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1211F13F9085994DF25741B /* ItineraryViewModel.swift */; };
+		F695F37AE471064593CD6D86 /* FavoritesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1A8B735132C610A6943D6D2 /* FavoritesViewModel.swift */; };
+		F69FDBE37F181CDF9A4E6146 /* UIKitBridge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIKitBridge.swift"; sourceTree = "<group>"; };
+		F6D7C1D11AA7B4B2798C8F5E /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9F7E9EAB1568DC7C142C113 /* SettingsView.swift */; };
+		F702AB41885787869ACB4E63 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F277BE7AD4B78EB1F9480353 /* ProfileViewModel.swift */; };
+		F723C3E3496FDB87B64BCE1F /* AdService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AdService.swift"; sourceTree = "<group>"; };
+		F7269E02FA0B6A8C268CC96F /* ExploreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8DDC1BE79883DBC1321EA37 /* ExploreView.swift */; };
+		F73BFC4993D558C2844970A5 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Automatic;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F7445D06343743991364CA8C /* Trip.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1BD1A390F4FA69A51E65CEE /* Trip.swift */; };
+		F745BA223E4DBEAE5BF1A449 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F174A75C3DF658FF8BF3CAFA /* HomeView.swift */; };
+		F768F8B228D9788DC87302A8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F29C7B681C8D62CBAC94D51C /* TripMate */;
+			targetProxy = FD36D33020B6BB89396BD1B3 /* PBXContainerItemProxy */;
+		};
+		F779A6DE1C6EB04ECC0A3779 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tripmate.student.TripMateTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/TripMate.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/TripMate";
+			};
+			name = Release;
+		};
+		F77A1B6E488FBAE9B0F6E522 /* TripMateTests */ = {
+			isa = PBXGroup;
+			children = (
+				FC1A88E6522D39339A610E71 /* TripMateTests.swift */,
+			);
+			path = "TripMateTests";
+			sourceTree = "<group>";
+		};
+		F784C05F1AE1E74BF5C9CFD3 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				FDABCA841BC34EC87D987B77 /* BannerAdView.swift */,
+
+				F84753215B9AA90BBDF4A08A /* DesignSystem.swift */,
+
+				FA04DA554E1173B9F073C9AA /* DestinationCardView.swift */,
+
+				FD703B8B1B93F5A0AC2D6135 /* FavoriteButton.swift */,
+
+				F5C12D1809BA0D749EF8676C /* RemoteImageView.swift */,
+
+				F2CCCC5E48D85F4A5651F6B3 /* WeatherCardView.swift */,
+			);
+			path = "Components";
+			sourceTree = "<group>";
+		};
+		F7884825134FA67284CEED5C /* AuthFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AuthFlowView.swift"; sourceTree = "<group>"; };
+		F7AE47C8E01A81CEBA523688 /* Preferences.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Preferences.swift"; sourceTree = "<group>"; };
+		F7CAD6D28479CBF802119921 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk.git";
+			requirement = {
+				kind = exactVersion;
+				version = 12.0.0;
+			};
+		};
+		F7E9828CD9EABB1463C1B84D /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads.git";
+			requirement = {
+				kind = exactVersion;
+				version = 13.13.0;
+			};
+		};
+		F7EC8F98B7A265120217712D /* TripMateTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F6137A6F58D979B3DA500C29 /* Build configuration list for PBXNativeTarget "TripMateTests" */;
+			buildPhases = (
+				FB6F43314D0693B2B792DAE1 /* Sources */,
+				FF115AF690239BFBFCB7B4DE /* Frameworks */,
+				F2BD6B9B82414E6AB1198F13 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F768F8B228D9788DC87302A8 /* PBXTargetDependency */,
+			);
+			name = TripMateTests;
+			packageProductDependencies = (
+			);
+			productName = TripMateTests;
+			productReference = FE02A90D9643568EA39115CF /* TripMateTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F801F9EF56C0556E537DF01E /* WeatherCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F2CCCC5E48D85F4A5651F6B3 /* WeatherCardView.swift */; };
+		F8430E3122A55C6FE7F72E3E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		F84753215B9AA90BBDF4A08A /* DesignSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DesignSystem.swift"; sourceTree = "<group>"; };
+		F8682261519D15BD64A9E5D3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F01A3C5142F5F1D1BD98EB15 /* AppContainer.swift in Sources */,
+				F923080AA2AF1AB7E19FAAB2 /* AppDelegate.swift in Sources */,
+				FCDB03D6265C694D749201BB /* TripMateApp.swift in Sources */,
+				FCB2B91690405F7F1EA4DAA3 /* AppConfig.swift in Sources */,
+				F494A1C74F38AAECC8CC30EB /* UIKitBridge.swift in Sources */,
+				F45D759C4FA8436BE05FD96F /* Activity.swift in Sources */,
+				FA25B302131A5F7CAD1958D8 /* AppRoute.swift in Sources */,
+				F326850797AF11A5B5DFF676 /* Destination.swift in Sources */,
+				F7445D06343743991364CA8C /* Trip.swift in Sources */,
+				F38536B03297D3805846510B /* UserModels.swift in Sources */,
+				F0347E77F08972A3F052C380 /* WeatherInfo.swift in Sources */,
+				F91BC071DBCB49B02C3D064D /* AdService.swift in Sources */,
+				FBFF810C53A8F1BC2F4DDA7A /* APIError.swift in Sources */,
+				FE0ADA6C5A0DBF9434869D00 /* HTTPClient.swift in Sources */,
+				F2862B9C64B9AA2C5D121DEC /* L10n.swift in Sources */,
+				F591FA794D79C9C56F4B93EF /* AppLanguage.swift in Sources */,
+				F18A0894C1708B90368A4E01 /* Preferences.swift in Sources */,
+				FFFFBAF5D390A1A358FC247A /* ThemeMode.swift in Sources */,
+				FAAC324FAF5102F8F40BBACB /* AuthService.swift in Sources */,
+				F4EB412406AB26CEC4B97013 /* CountriesService.swift in Sources */,
+				F043F3E9CD386AE95C95E644 /* DestinationPhotoService.swift in Sources */,
+				F4094C6EAA3F2DEBE900ED09 /* FirestoreService.swift in Sources */,
+				F1A63E3E4F31C87392637968 /* ImageCache.swift in Sources */,
+				F307B455E0DFEBD7072E6D0F /* NotificationService.swift in Sources */,
+				F40D7B0359AD168B65F91CC5 /* Validation.swift in Sources */,
+				FD053C9F254157AC0D7E41CE /* WeatherService.swift in Sources */,
+				F9B0F55CB0B4027833C0AFFE /* AuthViewModel.swift in Sources */,
+				F29BA1727247819F9EC70058 /* CreateTripViewModel.swift in Sources */,
+				FC87B742DA033A64E2453901 /* DestinationDetailViewModel.swift in Sources */,
+				FD5DBE0ADE30914A69821BB0 /* ExploreViewModel.swift in Sources */,
+				F695F37AE471064593CD6D86 /* FavoritesViewModel.swift in Sources */,
+				F04F01CDFEDEB764F6AB8CEF /* HomeViewModel.swift in Sources */,
+				F67C8A4964387EF72691D91C /* ItineraryViewModel.swift in Sources */,
+				FD73930B1D3DD8F2170E237A /* MapViewModel.swift in Sources */,
+				F0BE74C31E4602C2D281F390 /* OnboardingViewModel.swift in Sources */,
+				F702AB41885787869ACB4E63 /* ProfileViewModel.swift in Sources */,
+				F064C86E1F6397232A534827 /* SettingsViewModel.swift in Sources */,
+				F4C9AD4FE06C84AA7DE05289 /* TripDetailViewModel.swift in Sources */,
+				F04C0A3B03D72C33880BDA06 /* TripsViewModel.swift in Sources */,
+				F53AF8D5F7E65F31A2D6DE7C /* AuthFlowView.swift in Sources */,
+				F2FFFAC42323323EBBF45832 /* LoginView.swift in Sources */,
+				F16BE169C491F30482B88076 /* RegisterView.swift in Sources */,
+				F1F18F868FF426FDE939BB81 /* BannerAdView.swift in Sources */,
+				F40FE53F85A1014D45EB58B7 /* DesignSystem.swift in Sources */,
+				F9705E9D78E09A5B6C7F2D8C /* DestinationCardView.swift in Sources */,
+				F2FD56B2A59455ED86EC4C33 /* FavoriteButton.swift in Sources */,
+				FF11A630042C0B1742C90379 /* RemoteImageView.swift in Sources */,
+				F801F9EF56C0556E537DF01E /* WeatherCardView.swift in Sources */,
+				F385AAFF397BEF0A34E534E0 /* DestinationDetailView.swift in Sources */,
+				F7269E02FA0B6A8C268CC96F /* ExploreView.swift in Sources */,
+				F6684744B657B7D6BA7ACC7E /* FavoritesView.swift in Sources */,
+				F745BA223E4DBEAE5BF1A449 /* HomeView.swift in Sources */,
+				F58D0A93A5F7F4F8D59D056F /* MapScreenView.swift in Sources */,
+				FF440C35B5FA228EE169FA69 /* OnboardingView.swift in Sources */,
+				F58CBBA12552E0FE46A50760 /* SplashView.swift in Sources */,
+				FB9AB2A9A76AE8A69E814C84 /* ProfileView.swift in Sources */,
+				F6D7C1D11AA7B4B2798C8F5E /* SettingsView.swift in Sources */,
+				FDE0A9317A87047FFAE71F3D /* CreateTripView.swift in Sources */,
+				FE3F113CBCCF42E77AE985B9 /* ItineraryView.swift in Sources */,
+				F499EEC0F94353B9609A8E1B /* TripDetailView.swift in Sources */,
+				F3FAE29F39CDF3FE41703470 /* TripsView.swift in Sources */,
+				FEEF2CAC3CE889D883869855 /* ConfigurationRequiredView.swift in Sources */,
+				FC0126449F16970641BCF71F /* MainTabView.swift in Sources */,
+				F5CB98F9BCFE17867AEB69E4 /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F89695AEBBDD3A23EA26155A /* CountriesService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CountriesService.swift"; sourceTree = "<group>"; };
+		F8AB4120AD84554653FD03E5 /* Map */ = {
+			isa = PBXGroup;
+			children = (
+				F23A0A7672FC5B209ADCD6CC /* MapScreenView.swift */,
+			);
+			path = "Map";
+			sourceTree = "<group>";
+		};
+		F8BB2C1FF1462BC7BD85DBFB /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "OnboardingView.swift"; sourceTree = "<group>"; };
+		F8DDC1BE79883DBC1321EA37 /* ExploreView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ExploreView.swift"; sourceTree = "<group>"; };
+		F91BC071DBCB49B02C3D064D /* AdService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F723C3E3496FDB87B64BCE1F /* AdService.swift */; };
+		F923080AA2AF1AB7E19FAAB2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FDD0542F518D2E84FCABEAA3 /* AppDelegate.swift */; };
+		F92A0FD7CE11E445750A322B /* Explore */ = {
+			isa = PBXGroup;
+			children = (
+				FF6CA021355F5FB37E5569E4 /* DestinationDetailView.swift */,
+
+				F8DDC1BE79883DBC1321EA37 /* ExploreView.swift */,
+			);
+			path = "Explore";
+			sourceTree = "<group>";
+		};
+		F92B6F105F9A1DBA659F35CA /* CreateTripViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CreateTripViewModel.swift"; sourceTree = "<group>"; };
+		F94112CCBE5FB62CA4845803 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				F26E99B45E18991C235E1D43 /* Ads */,
+
+				F9FF14716A7D87CEE687130C /* Network */,
+
+				FB1DEECC68E23CE7E18C5E06 /* Preferences */,
+
+				F58215C2AD01E51379F81025 /* AuthService.swift */,
+
+				F89695AEBBDD3A23EA26155A /* CountriesService.swift */,
+
+				F12EDC45E1DAAE6933130A62 /* DestinationPhotoService.swift */,
+
+				FC2370BC9E87366F55D628A5 /* FirestoreService.swift */,
+
+				F3B808284958E9B617A549C2 /* ImageCache.swift */,
+
+				F32C32E5A5BCAC71F5FBBAAE /* NotificationService.swift */,
+
+				F9BA318E93625BB79890D353 /* Validation.swift */,
+
+				F274CE934ACB89DE4B1BAA0D /* WeatherService.swift */,
+			);
+			path = "Services";
+			sourceTree = "<group>";
+		};
+		F96A8BD79AC7C1E551195B9C /* ar.lproj in Resources */ = {isa = PBXBuildFile; fileRef = F14ADE684806E6BB9C7619FF /* ar.lproj */; };
+		F9705E9D78E09A5B6C7F2D8C /* DestinationCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA04DA554E1173B9F073C9AA /* DestinationCardView.swift */; };
+		F985792479562A5CBC946BCB /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "APIError.swift"; sourceTree = "<group>"; };
+		F98F54143AB4E86B28C3AFEE /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					F29C7B681C8D62CBAC94D51C = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					F7EC8F98B7A265120217712D = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = F29C7B681C8D62CBAC94D51C /* TripMate */;
+					};
+				};
+			};
+			buildConfigurationList = F12D04D787E90C9B967248BF /* Build configuration list for PBXProject "TripMate" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				fr,
+				ar,
+				Base,
+			);
+			mainGroup = FDF891E785808226D241F246 /* Project Root */;
+			packageReferences = (
+				F7CAD6D28479CBF802119921 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				F9F58522D6830E276C7567E4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				F7E9828CD9EABB1463C1B84D /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
+			productRefGroup = F00C45FD35CB0F9C5F764F07 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F29C7B681C8D62CBAC94D51C /* TripMate */,
+				F7EC8F98B7A265120217712D /* TripMateTests */,
+			);
+		};
+		F9B0F55CB0B4027833C0AFFE /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3904126FD3F0953B736AC0F /* AuthViewModel.swift */; };
+		F9B61C26E6270A7CE3C96842 /* Destination.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Destination.swift"; sourceTree = "<group>"; };
+		F9BA318E93625BB79890D353 /* Validation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Validation.swift"; sourceTree = "<group>"; };
+		F9E9E0BAC5093A2613B51D15 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppRoute.swift"; sourceTree = "<group>"; };
+		F9F58522D6830E276C7567E4 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS.git";
+			requirement = {
+				kind = exactVersion;
+				version = 10.1.0;
+			};
+		};
+		F9F7E9EAB1568DC7C142C113 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsView.swift"; sourceTree = "<group>"; };
+		F9FF14716A7D87CEE687130C /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				F985792479562A5CBC946BCB /* APIError.swift */,
+
+				FF94F2D0C326C5C01C21F707 /* HTTPClient.swift */,
+
+				F579DD1502C1B1319AEDD611 /* L10n.swift */,
+			);
+			path = "Network";
+			sourceTree = "<group>";
+		};
+		FA04DA554E1173B9F073C9AA /* DestinationCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DestinationCardView.swift"; sourceTree = "<group>"; };
+		FA08E4B95389526975BDAC3A /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = FFD7AE25384655068D895573 /* GoogleMobileAds */; };
+		FA0CA7D217E6A5B852D46813 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "LoginView.swift"; sourceTree = "<group>"; };
+		FA25B302131A5F7CAD1958D8 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = F9E9E0BAC5093A2613B51D15 /* AppRoute.swift */; };
+		FA53C186C2761EFD083FAAA1 /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = F03B5A24E19D20744E267F0D /* FirebaseFirestore */; };
+		FA6F1B556FC78C8425B5D016 /* FavoritesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FavoritesView.swift"; sourceTree = "<group>"; };
+		FAAC324FAF5102F8F40BBACB /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F58215C2AD01E51379F81025 /* AuthService.swift */; };
+		FB1CC4A249F2785A489DE2AE /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ProfileView.swift"; sourceTree = "<group>"; };
+		FB1DEECC68E23CE7E18C5E06 /* Preferences */ = {
+			isa = PBXGroup;
+			children = (
+				F146EB9273DB9DC1B5E87313 /* AppLanguage.swift */,
+
+				F7AE47C8E01A81CEBA523688 /* Preferences.swift */,
+
+				F40E458875A3082F3DD74B68 /* ThemeMode.swift */,
+			);
+			path = "Preferences";
+			sourceTree = "<group>";
+		};
+		FB417711BA54BE71B0AEFDDF /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = FF3497BCF0CE989AC7FF2ECF /* GoogleService-Info.plist */; };
+		FB4A398B0287342D0FC70AD4 /* TripDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TripDetailViewModel.swift"; sourceTree = "<group>"; };
+		FB644166399E7DD4E806268A /* CreateTripView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CreateTripView.swift"; sourceTree = "<group>"; };
+		FB644B73323EFE2D994914AB /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				FBC16BF6A4F14AF8C28E1A13 /* AppConfig.swift */,
+
+				F69FDBE37F181CDF9A4E6146 /* UIKitBridge.swift */,
+			);
+			path = "Configuration";
+			sourceTree = "<group>";
+		};
+		FB6CDB6E5D160E013280D3C6 /* TripMate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TripMate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FB6F43314D0693B2B792DAE1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FB91BA6359A2090A7A3FDE22 /* TripMateTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FB91BA6359A2090A7A3FDE22 /* TripMateTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC1A88E6522D39339A610E71 /* TripMateTests.swift */; };
+		FB9AB2A9A76AE8A69E814C84 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB1CC4A249F2785A489DE2AE /* ProfileView.swift */; };
+		FBA7CEC64EC78470D560DD96 /* TripDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TripDetailView.swift"; sourceTree = "<group>"; };
+		FBC16BF6A4F14AF8C28E1A13 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppConfig.swift"; sourceTree = "<group>"; };
+		FBC2C1F59F193A3DE45D6A8C /* TripMateApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TripMateApp.swift"; sourceTree = "<group>"; };
+		FBFF810C53A8F1BC2F4DDA7A /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = F985792479562A5CBC946BCB /* APIError.swift */; };
+		FC0126449F16970641BCF71F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F271848498EEEF9B5F2D42EB /* MainTabView.swift */; };
+		FC06FA1DB83A32DC11C36AD8 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				F174A75C3DF658FF8BF3CAFA /* HomeView.swift */,
+			);
+			path = "Home";
+			sourceTree = "<group>";
+		};
+		FC11B2347F2D34D9ED69624D /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				FEEE414E00A11B58FF6A8305 /* Activity.swift */,
+
+				F9E9E0BAC5093A2613B51D15 /* AppRoute.swift */,
+
+				F9B61C26E6270A7CE3C96842 /* Destination.swift */,
+
+				F1BD1A390F4FA69A51E65CEE /* Trip.swift */,
+
+				FDB56295E6B75E4E530DDE24 /* UserModels.swift */,
+
+				F55363A058E927D866AF03F6 /* WeatherInfo.swift */,
+			);
+			path = "Models";
+			sourceTree = "<group>";
+		};
+		FC1A88E6522D39339A610E71 /* TripMateTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TripMateTests.swift"; sourceTree = "<group>"; };
+		FC2370BC9E87366F55D628A5 /* FirestoreService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FirestoreService.swift"; sourceTree = "<group>"; };
+		FC87B742DA033A64E2453901 /* DestinationDetailViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEB55C8E383053BC3D34981B /* DestinationDetailViewModel.swift */; };
+		FCB2B91690405F7F1EA4DAA3 /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC16BF6A4F14AF8C28E1A13 /* AppConfig.swift */; };
+		FCBF3D0DF00F369DC4DB4892 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				F3904126FD3F0953B736AC0F /* AuthViewModel.swift */,
+
+				F92B6F105F9A1DBA659F35CA /* CreateTripViewModel.swift */,
+
+				FEB55C8E383053BC3D34981B /* DestinationDetailViewModel.swift */,
+
+				F3B8C15B3BE0BD93822B30E1 /* ExploreViewModel.swift */,
+
+				F1A8B735132C610A6943D6D2 /* FavoritesViewModel.swift */,
+
+				F618DFF514943E8941CF8DCB /* HomeViewModel.swift */,
+
+				F1211F13F9085994DF25741B /* ItineraryViewModel.swift */,
+
+				F443D1DFB2ADCD869D7A3D7A /* MapViewModel.swift */,
+
+				F42CA0312BE1D3F517F75401 /* OnboardingViewModel.swift */,
+
+				F277BE7AD4B78EB1F9480353 /* ProfileViewModel.swift */,
+
+				FE4B2128776B6ADC0A486490 /* SettingsViewModel.swift */,
+
+				FB4A398B0287342D0FC70AD4 /* TripDetailViewModel.swift */,
+
+				FDE9E78BA2A93D784302A4B0 /* TripsViewModel.swift */,
+			);
+			path = "ViewModels";
+			sourceTree = "<group>";
+		};
+		FCC982C4F58FE5F6D2B2680C /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = Accent;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "TripMate/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.tripmate.student.TripMate";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		FCDB03D6265C694D749201BB /* TripMateApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FBC2C1F59F193A3DE45D6A8C /* TripMateApp.swift */; };
+		FD053C9F254157AC0D7E41CE /* WeatherService.swift in Sources */ = {isa = PBXBuildFile; fileRef = F274CE934ACB89DE4B1BAA0D /* WeatherService.swift */; };
+		FD36D33020B6BB89396BD1B3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F98F54143AB4E86B28C3AFEE /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F29C7B681C8D62CBAC94D51C /* TripMate */;
+			remoteInfo = TripMate;
+		};
+		FD3B01587AE6D20CB913A174 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				FB1CC4A249F2785A489DE2AE /* ProfileView.swift */,
+			);
+			path = "Profile";
+			sourceTree = "<group>";
+		};
+		FD5DBE0ADE30914A69821BB0 /* ExploreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B8C15B3BE0BD93822B30E1 /* ExploreViewModel.swift */; };
+		FD6C791DAE4C536D4862B2AB /* en.lproj in Resources */ = {isa = PBXBuildFile; fileRef = F482D5E95A2D34349D089C3B /* en.lproj */; };
+		FD703B8B1B93F5A0AC2D6135 /* FavoriteButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "FavoriteButton.swift"; sourceTree = "<group>"; };
+		FD73930B1D3DD8F2170E237A /* MapViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F443D1DFB2ADCD869D7A3D7A /* MapViewModel.swift */; };
+		FDABCA841BC34EC87D987B77 /* BannerAdView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "BannerAdView.swift"; sourceTree = "<group>"; };
+		FDB56295E6B75E4E530DDE24 /* UserModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UserModels.swift"; sourceTree = "<group>"; };
+		FDD0542F518D2E84FCABEAA3 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppDelegate.swift"; sourceTree = "<group>"; };
+		FDE0A9317A87047FFAE71F3D /* CreateTripView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB644166399E7DD4E806268A /* CreateTripView.swift */; };
+		FDE9E78BA2A93D784302A4B0 /* TripsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "TripsViewModel.swift"; sourceTree = "<group>"; };
+		FDF891E785808226D241F246 /* Project Root */ = {
+			isa = PBXGroup;
+			children = (
+				F4F14B173B5FB5CA7D81650E /* TripMate */,
+
+				F77A1B6E488FBAE9B0F6E522 /* TripMateTests */,
+
+				FF3497BCF0CE989AC7FF2ECF /* GoogleService-Info.plist */,
+
+				F00C45FD35CB0F9C5F764F07 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		FE02A90D9643568EA39115CF /* TripMateTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = TripMateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE0ADA6C5A0DBF9434869D00 /* HTTPClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF94F2D0C326C5C01C21F707 /* HTTPClient.swift */; };
+		FE1799B78E9AACC7384FA2A6 /* Favorites */ = {
+			isa = PBXGroup;
+			children = (
+				FA6F1B556FC78C8425B5D016 /* FavoritesView.swift */,
+			);
+			path = "Favorites";
+			sourceTree = "<group>";
+		};
+		FE28FAD8F60ECDED9B4AD087 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F96A8BD79AC7C1E551195B9C /* ar.lproj in Resources */,
+				F09F5FECD8B6BFF59D63CCAD /* Assets.xcassets in Resources */,
+				FD6C791DAE4C536D4862B2AB /* en.lproj in Resources */,
+				FF650272CC61C127B284D199 /* fr.lproj in Resources */,
+				FB417711BA54BE71B0AEFDDF /* GoogleService-Info.plist in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FE3F113CBCCF42E77AE985B9 /* ItineraryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FF3F72005DB32619225649D3 /* ItineraryView.swift */; };
+		FE4B2128776B6ADC0A486490 /* SettingsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsViewModel.swift"; sourceTree = "<group>"; };
+		FE714EA6B584B14C3FE3913F /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = F528C401C34C3045570C1E71 /* FirebaseAuth */; };
+		FE96D190D3431591FDEF06B2 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F14ADE684806E6BB9C7619FF /* ar.lproj */,
+
+				F8430E3122A55C6FE7F72E3E /* Assets.xcassets */,
+
+				F482D5E95A2D34349D089C3B /* en.lproj */,
+
+				F37A5BA02C88839B20FB821D /* fr.lproj */,
+			);
+			path = "Resources";
+			sourceTree = "<group>";
+		};
+		FE96EB37043D6CBF60244898 /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = F147C4662444631333629C1A /* FirebaseCore */; };
+		FEB55C8E383053BC3D34981B /* DestinationDetailViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DestinationDetailViewModel.swift"; sourceTree = "<group>"; };
+		FEEE414E00A11B58FF6A8305 /* Activity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Activity.swift"; sourceTree = "<group>"; };
+		FEEF2CAC3CE889D883869855 /* ConfigurationRequiredView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3B8D456F13F068A4D436FFC /* ConfigurationRequiredView.swift */; };
+		FF001BC2AF9EB5498B336075 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE96EB37043D6CBF60244898 /* FirebaseCore in Frameworks */,
+				FE714EA6B584B14C3FE3913F /* FirebaseAuth in Frameworks */,
+				FA53C186C2761EFD083FAAA1 /* FirebaseFirestore in Frameworks */,
+				F0126179D7075F09957E2293 /* GoogleSignIn in Frameworks */,
+				FA08E4B95389526975BDAC3A /* GoogleMobileAds in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF115AF690239BFBFCB7B4DE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FF11A630042C0B1742C90379 /* RemoteImageView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5C12D1809BA0D749EF8676C /* RemoteImageView.swift */; };
+		FF3497BCF0CE989AC7FF2ECF /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
+		FF3F72005DB32619225649D3 /* ItineraryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ItineraryView.swift"; sourceTree = "<group>"; };
+		FF440C35B5FA228EE169FA69 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F8BB2C1FF1462BC7BD85DBFB /* OnboardingView.swift */; };
+		FF5B6FD8E8B40E4E338275BF /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RootView.swift"; sourceTree = "<group>"; };
+		FF650272CC61C127B284D199 /* fr.lproj in Resources */ = {isa = PBXBuildFile; fileRef = F37A5BA02C88839B20FB821D /* fr.lproj */; };
+		FF6CA021355F5FB37E5569E4 /* DestinationDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DestinationDetailView.swift"; sourceTree = "<group>"; };
+		FF6D58D99EE1D3B8C645CD4A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+		FF94F2D0C326C5C01C21F707 /* HTTPClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HTTPClient.swift"; sourceTree = "<group>"; };
+		FFD7AE25384655068D895573 /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F7E9828CD9EABB1463C1B84D /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		FFFFBAF5D390A1A358FC247A /* ThemeMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = F40E458875A3082F3DD74B68 /* ThemeMode.swift */; };
+	};
+	rootObject = F98F54143AB4E86B28C3AFEE /* Project object */;
+}

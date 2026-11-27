@@ -1,0 +1,21 @@
+# Xcode
+build/
+DerivedData/
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+
+# SwiftPM / CocoaPods
+.swiftpm/
+Package.resolved
+Pods/
+
+# OS / editor
+.DS_Store
+*.swp
+__pycache__/
+*.pyc
+*.zip
+
+# Local secrets (the committed template stays tracked)
+GoogleService-Info.plist.local
