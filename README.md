@@ -96,3 +96,4 @@ This repository was produced in an environment **without Xcode or a macOS toolch
 - [Setup guide](docs/SETUP.md)
 - [Architecture](docs/ARCHITECTURE.md)
 - [Testing](docs/TESTING.md)
+# projet-ios-2026-2027
